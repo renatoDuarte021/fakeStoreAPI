@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FakeStore App</string>
+    <string name="title_activity_main">FakeStore App</string>
+    <string name="package_name">com.fakestore.app</string>
+    <string name="custom_url_scheme">com.fakestore.app</string>
+</resources>
